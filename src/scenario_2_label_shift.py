@@ -61,7 +61,7 @@ cramers_v = np.sqrt(
 )
 
 comparison.to_csv(
-    RESULTS_DIR / "label_shift_results.csv",
+    RESULTS_DIR / "scenario_2_label_shift_results.csv",
     index=False
 )
 

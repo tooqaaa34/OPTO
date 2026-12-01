@@ -46,7 +46,7 @@ results_df = results_df.sort_values(
     ascending=False
 )
 
-output_path = RESULTS_DIR / "covariate_shift_results.csv"
+output_path = RESULTS_DIR / "scenario_1_covariate_shift_results.csv"
 results_df.to_csv(output_path, index=False)
 
 print("=" * 50)

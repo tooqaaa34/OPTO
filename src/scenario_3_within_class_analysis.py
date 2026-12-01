@@ -76,7 +76,7 @@ for class_id in class_ids:
     results.loc[mask, "Significant"] = reject
 
 results.to_csv(
-    RESULTS_DIR / "within_class_feature_analysis.csv",
+    RESULTS_DIR / "scenario_3_within_class_analysis.csv",
     index=False
 )
 

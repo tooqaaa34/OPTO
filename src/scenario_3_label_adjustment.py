@@ -113,7 +113,7 @@ new_standardized = np.sum(
 class_results["Historical_Weight"] = weights
 
 class_results.to_csv(
-    RESULTS_DIR / "concept_drift_label_adjustment.csv",
+    RESULTS_DIR / "scenario_3_label_adjustment.csv",
     index=False
 )
 

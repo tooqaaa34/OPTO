@@ -72,7 +72,7 @@ summary = pd.DataFrame({
 })
 
 summary.to_csv(
-    RESULTS_DIR / "emerging_class_summary.csv",
+    RESULTS_DIR / "scenario_4_emerging_class_summary.csv",
     index=False
 )
 

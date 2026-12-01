@@ -144,12 +144,12 @@ print("\nDistance Group Analysis")
 print(summary.to_string(index=False))
 
 results.to_csv(
-    RESULTS_DIR / "concept_drift_all_records.csv",
+    RESULTS_DIR / "scenario_3_all_records.csv",
     index=False
 )
 
 summary.to_csv(
-    RESULTS_DIR / "concept_drift_coverage_summary.csv",
+    RESULTS_DIR / "scenario_3_coverage_summary.csv",
     index=False
 )
 

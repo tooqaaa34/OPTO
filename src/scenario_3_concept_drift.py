@@ -78,7 +78,7 @@ results = pd.DataFrame({
 })
 
 results.to_csv(
-    RESULTS_DIR / "concept_drift_matches.csv",
+    RESULTS_DIR / "scenario_3_concept_drift_matches.csv",
     index=False
 )
 
@@ -123,4 +123,4 @@ class_comparison = pd.crosstab(
 print(class_comparison)
 
 print("\nResults saved to:")
-print(RESULTS_DIR / "concept_drift_matches.csv")
+print(RESULTS_DIR / "scenario_3_concept_drift_matches.csv")
