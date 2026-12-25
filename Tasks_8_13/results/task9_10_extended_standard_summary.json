@@ -1,0 +1,110 @@
+{
+    "experiment": "standard",
+    "classifier": "Random Forest",
+    "algorithm": "Extended PSO",
+    "objective_function": "1 - Validation Macro-F1",
+    "previous_validation_accuracy": 0.9910112359550561,
+    "previous_validation_macro_f1": 0.9893107486826138,
+    "extended_validation_accuracy": 0.9910112359550561,
+    "extended_validation_macro_f1": 0.9893107486826138,
+    "macro_f1_improvement": 0.0,
+    "improved": false,
+    "best_objective": 0.010689251317386184,
+    "best_hyperparameters": {
+        "n_estimators": 100,
+        "max_depth": null,
+        "min_samples_split": 2,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt",
+        "class_weight": null
+    },
+    "recommended_model": "task9_10_standard_optimized.joblib",
+    "population_size": 12,
+    "iterations": 15,
+    "total_evaluations": 180,
+    "inertia": 0.7,
+    "cognitive_coefficient": 1.5,
+    "social_coefficient": 1.5,
+    "random_state": 42,
+    "optimization_time_seconds": 84.75912679999601,
+    "search_space": {
+        "n_estimators": [
+            50,
+            75,
+            100,
+            125,
+            150,
+            175,
+            200,
+            250,
+            300
+        ],
+        "max_depth": [
+            null,
+            5,
+            8,
+            10,
+            15,
+            20,
+            25,
+            30,
+            40
+        ],
+        "min_samples_split": [
+            2,
+            3,
+            4,
+            6,
+            8,
+            10,
+            15
+        ],
+        "min_samples_leaf": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            8
+        ],
+        "max_features": [
+            "sqrt",
+            "log2",
+            0.25,
+            0.5,
+            0.75,
+            1.0
+        ],
+        "class_weight": [
+            null,
+            "balanced",
+            "balanced_subsample"
+        ]
+    },
+    "selected_features": [
+        "Feature7",
+        "Feature11",
+        "Feature13",
+        "Feature14",
+        "Feature15",
+        "Feature23",
+        "Feature26",
+        "Feature27",
+        "Feature36",
+        "Feature38",
+        "Feature40",
+        "Feature41",
+        "Feature49",
+        "Feature78",
+        "Feature81",
+        "Feature83",
+        "Feature96",
+        "Feature106",
+        "Feature108",
+        "Feature116",
+        "Feature121",
+        "Feature123",
+        "Feature124"
+    ],
+    "protocol_note": "Additional search performed after the initial experimental evaluation. Candidate selection uses historical validation Macro-F1 only."
+}

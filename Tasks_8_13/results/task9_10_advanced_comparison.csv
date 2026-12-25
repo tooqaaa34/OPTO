@@ -1,0 +1,3 @@
+Experiment,Previous_Macro_F1,Advanced_Macro_F1,Improvement,Recommended_Model
+standard,0.9893107486826138,0.9906913958301193,0.0013806471475055204,task9_10_advanced_standard_optimized.joblib
+emerging,0.9897688390638578,0.9914109380915435,0.0016420990276856395,task9_10_advanced_emerging_optimized.joblib

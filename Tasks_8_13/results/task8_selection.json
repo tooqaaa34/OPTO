@@ -1,0 +1,32 @@
+{
+    "selected_model": "Random Forest",
+    "validation_accuracy": 0.9910112359550561,
+    "validation_macro_f1": 0.9893107486826138,
+    "selected_features": [
+        "Feature7",
+        "Feature11",
+        "Feature13",
+        "Feature14",
+        "Feature15",
+        "Feature23",
+        "Feature26",
+        "Feature27",
+        "Feature36",
+        "Feature38",
+        "Feature40",
+        "Feature41",
+        "Feature49",
+        "Feature78",
+        "Feature81",
+        "Feature83",
+        "Feature96",
+        "Feature106",
+        "Feature108",
+        "Feature116",
+        "Feature121",
+        "Feature123",
+        "Feature124"
+    ],
+    "random_state": 42,
+    "selection_criterion": "Macro-F1, then accuracy"
+}

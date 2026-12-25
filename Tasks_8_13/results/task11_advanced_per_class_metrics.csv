@@ -1,0 +1,36 @@
+Scenario_Number,Scenario,Model,Dataset,Class,Precision,Recall,F1_Score,Support,Class_In_Training
+Historical,Historical Test Window,Standard Advanced-PSO Random Forest,test_selected.csv,1,1.0,0.9945652173913043,0.997275204359673,184,True
+Historical,Historical Test Window,Standard Advanced-PSO Random Forest,test_selected.csv,2,0.9957805907172996,0.9957805907172996,0.9957805907172996,237,True
+Historical,Historical Test Window,Standard Advanced-PSO Random Forest,test_selected.csv,3,0.9753086419753086,0.9753086419753086,0.9753086419753086,81,True
+Historical,Historical Test Window,Standard Advanced-PSO Random Forest,test_selected.csv,4,0.9861111111111112,0.9726027397260274,0.9793103448275862,73,True
+Historical,Historical Test Window,Standard Advanced-PSO Random Forest,test_selected.csv,5,0.9913419913419913,0.9828326180257511,0.9870689655172413,233,True
+Historical,Historical Test Window,Standard Advanced-PSO Random Forest,test_selected.csv,6,0.9534883720930233,1.0,0.9761904761904762,82,True
+Historical-Control,Historical Test Window - Emerging Model (Known Classes),Emerging Advanced-PSO Random Forest,emerging_test_selected.csv,1,1.0,0.9945652173913043,0.997275204359673,184,True
+Historical-Control,Historical Test Window - Emerging Model (Known Classes),Emerging Advanced-PSO Random Forest,emerging_test_selected.csv,2,0.9957805907172996,0.9957805907172996,0.9957805907172996,237,True
+Historical-Control,Historical Test Window - Emerging Model (Known Classes),Emerging Advanced-PSO Random Forest,emerging_test_selected.csv,3,0.9753086419753086,0.9753086419753086,0.9753086419753086,81,True
+Historical-Control,Historical Test Window - Emerging Model (Known Classes),Emerging Advanced-PSO Random Forest,emerging_test_selected.csv,5,0.9871244635193133,0.9871244635193133,0.9871244635193133,233,True
+Historical-Control,Historical Test Window - Emerging Model (Known Classes),Emerging Advanced-PSO Random Forest,emerging_test_selected.csv,6,0.9879518072289156,1.0,0.9939393939393939,82,True
+1,Scenario 1 - Concept Drift P(Y|X),Standard Advanced-PSO Random Forest,new_data_selected.csv,1,0.5980278422273781,0.7694029850746269,0.672976501305483,1340,True
+1,Scenario 1 - Concept Drift P(Y|X),Standard Advanced-PSO Random Forest,new_data_selected.csv,2,0.5367063492063492,0.8032665181885672,0.6434730895034195,1347,True
+1,Scenario 1 - Concept Drift P(Y|X),Standard Advanced-PSO Random Forest,new_data_selected.csv,3,0.6848691695108078,0.5472727272727272,0.608388074785245,1100,True
+1,Scenario 1 - Concept Drift P(Y|X),Standard Advanced-PSO Random Forest,new_data_selected.csv,4,0.6588785046728972,0.3884297520661157,0.48873483535528595,1452,True
+1,Scenario 1 - Concept Drift P(Y|X),Standard Advanced-PSO Random Forest,new_data_selected.csv,5,0.7155635062611807,0.8270158511371468,0.7672634271099744,1451,True
+1,Scenario 1 - Concept Drift P(Y|X),Standard Advanced-PSO Random Forest,new_data_selected.csv,6,0.6957575757575758,0.445998445998446,0.5435606060606061,1287,True
+2,Scenario 2 - Covariate Shift P(X),Standard Advanced-PSO Random Forest,new_data_selected.csv,1,0.5980278422273781,0.7694029850746269,0.672976501305483,1340,True
+2,Scenario 2 - Covariate Shift P(X),Standard Advanced-PSO Random Forest,new_data_selected.csv,2,0.5367063492063492,0.8032665181885672,0.6434730895034195,1347,True
+2,Scenario 2 - Covariate Shift P(X),Standard Advanced-PSO Random Forest,new_data_selected.csv,3,0.6848691695108078,0.5472727272727272,0.608388074785245,1100,True
+2,Scenario 2 - Covariate Shift P(X),Standard Advanced-PSO Random Forest,new_data_selected.csv,4,0.6588785046728972,0.3884297520661157,0.48873483535528595,1452,True
+2,Scenario 2 - Covariate Shift P(X),Standard Advanced-PSO Random Forest,new_data_selected.csv,5,0.7155635062611807,0.8270158511371468,0.7672634271099744,1451,True
+2,Scenario 2 - Covariate Shift P(X),Standard Advanced-PSO Random Forest,new_data_selected.csv,6,0.6957575757575758,0.445998445998446,0.5435606060606061,1287,True
+3,Scenario 3 - Emerging Class,Emerging Advanced-PSO Random Forest,emerging_new_data_selected.csv,1,0.44913986537023187,0.8962686567164179,0.5984055804683608,1340,True
+3,Scenario 3 - Emerging Class,Emerging Advanced-PSO Random Forest,emerging_new_data_selected.csv,2,0.5502121640735502,0.8663697104677061,0.6730103806228374,1347,True
+3,Scenario 3 - Emerging Class,Emerging Advanced-PSO Random Forest,emerging_new_data_selected.csv,3,0.7756756756756756,0.5218181818181818,0.6239130434782608,1100,True
+3,Scenario 3 - Emerging Class,Emerging Advanced-PSO Random Forest,emerging_new_data_selected.csv,4,0.0,0.0,0.0,1452,False
+3,Scenario 3 - Emerging Class,Emerging Advanced-PSO Random Forest,emerging_new_data_selected.csv,5,0.7269029633933759,0.8621640248104755,0.7887767969735183,1451,True
+3,Scenario 3 - Emerging Class,Emerging Advanced-PSO Random Forest,emerging_new_data_selected.csv,6,0.6893203883495146,0.3861693861693862,0.4950199203187251,1287,True
+4,Scenario 4 - Label Distribution Shift P(Y),Standard Advanced-PSO Random Forest,new_data_selected.csv,1,0.5980278422273781,0.7694029850746269,0.672976501305483,1340,True
+4,Scenario 4 - Label Distribution Shift P(Y),Standard Advanced-PSO Random Forest,new_data_selected.csv,2,0.5367063492063492,0.8032665181885672,0.6434730895034195,1347,True
+4,Scenario 4 - Label Distribution Shift P(Y),Standard Advanced-PSO Random Forest,new_data_selected.csv,3,0.6848691695108078,0.5472727272727272,0.608388074785245,1100,True
+4,Scenario 4 - Label Distribution Shift P(Y),Standard Advanced-PSO Random Forest,new_data_selected.csv,4,0.6588785046728972,0.3884297520661157,0.48873483535528595,1452,True
+4,Scenario 4 - Label Distribution Shift P(Y),Standard Advanced-PSO Random Forest,new_data_selected.csv,5,0.7155635062611807,0.8270158511371468,0.7672634271099744,1451,True
+4,Scenario 4 - Label Distribution Shift P(Y),Standard Advanced-PSO Random Forest,new_data_selected.csv,6,0.6957575757575758,0.445998445998446,0.5435606060606061,1287,True

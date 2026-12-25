@@ -1,0 +1,154 @@
+{
+    "task": 13,
+    "dataset": "Historical selected-feature train, validation and test datasets from Tasks 6-7",
+    "training_records": 4153,
+    "validation_records": 890,
+    "test_records": 890,
+    "selected_input_features": [
+        "Feature7",
+        "Feature11",
+        "Feature13",
+        "Feature14",
+        "Feature15",
+        "Feature23",
+        "Feature26",
+        "Feature27",
+        "Feature36",
+        "Feature38",
+        "Feature40",
+        "Feature41",
+        "Feature49",
+        "Feature78",
+        "Feature81",
+        "Feature83",
+        "Feature96",
+        "Feature106",
+        "Feature108",
+        "Feature116",
+        "Feature121",
+        "Feature123",
+        "Feature124"
+    ],
+    "classes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+    ],
+    "test_policy": "Test data is not used by either optimization objective or configuration selection. Test metrics are calculated only after validation-based configuration or feature-subset selection.",
+    "gradient_methods": {
+        "classifier": "Multinomial Softmax Regression",
+        "regularization_l2": 0.001,
+        "seeds": [
+            42,
+            123,
+            2026
+        ],
+        "selection_rule": "Highest mean validation Macro-F1 across the three seeds for each optimizer; test evaluation is restricted to that selected setting.",
+        "Gradient Descent": {
+            "learning_rates": [
+                0.01,
+                0.05,
+                0.1,
+                0.5
+            ],
+            "maximum_epochs": 200,
+            "batch_size": "Full training set"
+        },
+        "Stochastic Gradient Descent": {
+            "learning_rates": [
+                0.01,
+                0.05,
+                0.1
+            ],
+            "batch_sizes": [
+                32,
+                64,
+                128
+            ],
+            "maximum_epochs": 150
+        },
+        "Newton Method": {
+            "damping_values": [
+                0.0001,
+                0.001,
+                0.01,
+                0.1
+            ],
+            "maximum_iterations": 40,
+            "line_search": "Backtracking with step halving",
+            "hessian_vectorization": "Class-major parameter indexing consistent with column-major vectorization"
+        }
+    },
+    "metaheuristics": {
+        "classifier": "LogisticRegression(C=1.0, solver='lbfgs', max_iter=1000)",
+        "objective": "Validation Macro-F1 - 0.01 * selected_feature_count / total_feature_count",
+        "feature_penalty": 0.01,
+        "same_training_validation_data_and_classifier": true,
+        "population_or_swarm_size": 8,
+        "objective_evaluation_budget_per_run": 40,
+        "runs_per_algorithm": 3,
+        "seeds": [
+            42,
+            123,
+            2026
+        ],
+        "Genetic Algorithm": {
+            "population_size": 8,
+            "generations": 5,
+            "crossover_probability": 0.9,
+            "mutation_probability_per_bit": 0.043478260869565216,
+            "selection": "Tournament size 3",
+            "elitism": 2
+        },
+        "Particle Swarm Optimization": {
+            "swarm_size": 8,
+            "iterations": 5,
+            "inertia": 0.7,
+            "cognitive_coefficient": 1.5,
+            "social_coefficient": 1.5,
+            "velocity_limits": [
+                -6,
+                6
+            ],
+            "binary_transfer": "Sigmoid"
+        },
+        "Simulated Annealing": {
+            "objective_evaluations": 40,
+            "initial_temperature": 0.1,
+            "final_temperature": 0.03,
+            "cooling_schedule": "Geometric",
+            "neighborhood": "Random feature bit flips"
+        }
+    },
+    "stability": "Mean and sample standard deviation are calculated over three independent random seeds for every optimizer and the repeated baseline.",
+    "best_gradient_validation_setting": {
+        "Optimizer": "Newton Method",
+        "Learning_Rate": null,
+        "Batch_Size": null,
+        "Damping": 0.001,
+        "Mean_Validation_Macro_F1": 0.9853586378013294,
+        "Std_Validation_Macro_F1": 0.0011750599616211002,
+        "Mean_Execution_Time_Seconds": 2.340259866672568,
+        "Std_Execution_Time_Seconds": 0.2674675935902973,
+        "Mean_Iterations_Completed": 23.0
+    },
+    "best_metaheuristic_by_validation_macro_f1": "Particle Swarm Optimization",
+    "best_metaheuristic_mean_validation_macro_f1": 0.9855828559098446,
+    "outputs": [
+        "task13_gradient_optimizer_runs.csv",
+        "task13_gradient_optimizer_validation_comparison.csv",
+        "task13_gradient_optimizer_selected_runs.csv",
+        "task13_gradient_optimizer_comparison.csv",
+        "task13_gradient_convergence.csv",
+        "task13_gradient_convergence.png",
+        "task13_metaheuristic_runs.csv",
+        "task13_metaheuristic_baseline_runs.csv",
+        "task13_metaheuristic_comparison.csv",
+        "task13_metaheuristic_convergence.csv",
+        "task13_metaheuristic_convergence.png",
+        "task13_selected_features.csv"
+    ]
+}

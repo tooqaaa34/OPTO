@@ -1,0 +1,101 @@
+{
+    "experiment": "standard",
+    "classifier": "Random Forest",
+    "optimization_algorithm": "PSO",
+    "objective_function": "1 - Validation Macro-F1",
+    "best_hyperparameters": {
+        "n_estimators": 100,
+        "max_depth": null,
+        "min_samples_split": 2,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt"
+    },
+    "baseline_validation_accuracy": 0.9910112359550561,
+    "baseline_validation_macro_f1": 0.9893107486826138,
+    "optimized_validation_accuracy": 0.9910112359550561,
+    "optimized_validation_macro_f1": 0.9893107486826138,
+    "best_objective": 0.010689251317386184,
+    "macro_f1_improvement": 0.0,
+    "optimization_time_seconds": 14.345622599998023,
+    "population_size": 6,
+    "iterations": 6,
+    "total_evaluations": 36,
+    "inertia": 0.7,
+    "cognitive_coefficient": 1.5,
+    "social_coefficient": 1.5,
+    "random_state": 42,
+    "search_space": {
+        "n_estimators": [
+            50,
+            75,
+            100,
+            125,
+            150,
+            175,
+            200
+        ],
+        "max_depth": [
+            null,
+            5,
+            10,
+            15,
+            20,
+            25,
+            30
+        ],
+        "min_samples_split": [
+            2,
+            3,
+            4,
+            6,
+            8,
+            10
+        ],
+        "min_samples_leaf": [
+            1,
+            2,
+            3,
+            4,
+            5
+        ],
+        "max_features": [
+            "sqrt",
+            "log2",
+            0.5,
+            1.0
+        ]
+    },
+    "selected_features": [
+        "Feature7",
+        "Feature11",
+        "Feature13",
+        "Feature14",
+        "Feature15",
+        "Feature23",
+        "Feature26",
+        "Feature27",
+        "Feature36",
+        "Feature38",
+        "Feature40",
+        "Feature41",
+        "Feature49",
+        "Feature78",
+        "Feature81",
+        "Feature83",
+        "Feature96",
+        "Feature106",
+        "Feature108",
+        "Feature116",
+        "Feature121",
+        "Feature123",
+        "Feature124"
+    ],
+    "training_classes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ]
+}

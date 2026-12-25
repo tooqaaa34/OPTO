@@ -1,0 +1,122 @@
+{
+    "experiment": "emerging",
+    "classifier": "Random Forest",
+    "algorithm": "Advanced PSO",
+    "objective_function": "1 - Validation Macro-F1",
+    "previous_validation_accuracy": 0.991442542787286,
+    "previous_validation_macro_f1": 0.9897688390638578,
+    "advanced_validation_accuracy": 0.9926650366748166,
+    "advanced_validation_macro_f1": 0.9914109380915435,
+    "macro_f1_improvement": 0.0016420990276856395,
+    "improved": true,
+    "best_objective": 0.008589061908456541,
+    "best_hyperparameters": {
+        "n_estimators": 100,
+        "max_depth": null,
+        "min_samples_split": 2,
+        "min_samples_leaf": 1,
+        "max_features": "log2",
+        "criterion": "entropy",
+        "max_samples": null,
+        "class_weight": null
+    },
+    "recommended_model": "task9_10_advanced_emerging_optimized.joblib",
+    "population_size": 12,
+    "iterations": 15,
+    "total_evaluations": 180,
+    "unique_evaluations": 35,
+    "inertia": 0.7,
+    "cognitive_coefficient": 1.5,
+    "social_coefficient": 1.5,
+    "pso_random_state": 123,
+    "classifier_random_state": 42,
+    "optimization_time_seconds": 35.35937209997792,
+    "search_space": {
+        "n_estimators": [
+            100,
+            200,
+            300,
+            400,
+            500
+        ],
+        "max_depth": [
+            null,
+            5,
+            10,
+            15,
+            20,
+            30,
+            40
+        ],
+        "min_samples_split": [
+            2,
+            3,
+            5,
+            10,
+            15
+        ],
+        "min_samples_leaf": [
+            1,
+            2,
+            3,
+            5,
+            8
+        ],
+        "max_features": [
+            "sqrt",
+            "log2",
+            0.3,
+            0.5,
+            0.7,
+            1.0
+        ],
+        "criterion": [
+            "gini",
+            "entropy",
+            "log_loss"
+        ],
+        "max_samples": [
+            null,
+            0.6,
+            0.8,
+            0.9
+        ],
+        "class_weight": [
+            null,
+            "balanced",
+            "balanced_subsample"
+        ]
+    },
+    "selected_features": [
+        "Feature7",
+        "Feature11",
+        "Feature13",
+        "Feature14",
+        "Feature15",
+        "Feature17",
+        "Feature23",
+        "Feature26",
+        "Feature27",
+        "Feature34",
+        "Feature36",
+        "Feature38",
+        "Feature41",
+        "Feature78",
+        "Feature81",
+        "Feature83",
+        "Feature93",
+        "Feature96",
+        "Feature106",
+        "Feature107",
+        "Feature108",
+        "Feature116",
+        "Feature123"
+    ],
+    "training_classes": [
+        1,
+        2,
+        3,
+        5,
+        6
+    ]
+}

@@ -1,0 +1,208 @@
+Algorithm,Seed,Feature,Selected
+Genetic Algorithm,42,Feature7,0
+Genetic Algorithm,42,Feature11,0
+Genetic Algorithm,42,Feature13,1
+Genetic Algorithm,42,Feature14,1
+Genetic Algorithm,42,Feature15,0
+Genetic Algorithm,42,Feature23,1
+Genetic Algorithm,42,Feature26,1
+Genetic Algorithm,42,Feature27,1
+Genetic Algorithm,42,Feature36,0
+Genetic Algorithm,42,Feature38,1
+Genetic Algorithm,42,Feature40,0
+Genetic Algorithm,42,Feature41,1
+Genetic Algorithm,42,Feature49,1
+Genetic Algorithm,42,Feature78,1
+Genetic Algorithm,42,Feature81,1
+Genetic Algorithm,42,Feature83,1
+Genetic Algorithm,42,Feature96,1
+Genetic Algorithm,42,Feature106,0
+Genetic Algorithm,42,Feature108,0
+Genetic Algorithm,42,Feature116,0
+Genetic Algorithm,42,Feature121,1
+Genetic Algorithm,42,Feature123,0
+Genetic Algorithm,42,Feature124,1
+Genetic Algorithm,123,Feature7,0
+Genetic Algorithm,123,Feature11,0
+Genetic Algorithm,123,Feature13,1
+Genetic Algorithm,123,Feature14,1
+Genetic Algorithm,123,Feature15,0
+Genetic Algorithm,123,Feature23,0
+Genetic Algorithm,123,Feature26,1
+Genetic Algorithm,123,Feature27,0
+Genetic Algorithm,123,Feature36,0
+Genetic Algorithm,123,Feature38,0
+Genetic Algorithm,123,Feature40,0
+Genetic Algorithm,123,Feature41,0
+Genetic Algorithm,123,Feature49,1
+Genetic Algorithm,123,Feature78,1
+Genetic Algorithm,123,Feature81,0
+Genetic Algorithm,123,Feature83,1
+Genetic Algorithm,123,Feature96,0
+Genetic Algorithm,123,Feature106,1
+Genetic Algorithm,123,Feature108,1
+Genetic Algorithm,123,Feature116,0
+Genetic Algorithm,123,Feature121,1
+Genetic Algorithm,123,Feature123,0
+Genetic Algorithm,123,Feature124,1
+Genetic Algorithm,2026,Feature7,0
+Genetic Algorithm,2026,Feature11,1
+Genetic Algorithm,2026,Feature13,0
+Genetic Algorithm,2026,Feature14,1
+Genetic Algorithm,2026,Feature15,1
+Genetic Algorithm,2026,Feature23,1
+Genetic Algorithm,2026,Feature26,0
+Genetic Algorithm,2026,Feature27,1
+Genetic Algorithm,2026,Feature36,0
+Genetic Algorithm,2026,Feature38,0
+Genetic Algorithm,2026,Feature40,1
+Genetic Algorithm,2026,Feature41,1
+Genetic Algorithm,2026,Feature49,0
+Genetic Algorithm,2026,Feature78,1
+Genetic Algorithm,2026,Feature81,0
+Genetic Algorithm,2026,Feature83,1
+Genetic Algorithm,2026,Feature96,1
+Genetic Algorithm,2026,Feature106,1
+Genetic Algorithm,2026,Feature108,0
+Genetic Algorithm,2026,Feature116,1
+Genetic Algorithm,2026,Feature121,1
+Genetic Algorithm,2026,Feature123,0
+Genetic Algorithm,2026,Feature124,1
+Particle Swarm Optimization,42,Feature7,0
+Particle Swarm Optimization,42,Feature11,1
+Particle Swarm Optimization,42,Feature13,0
+Particle Swarm Optimization,42,Feature14,1
+Particle Swarm Optimization,42,Feature15,0
+Particle Swarm Optimization,42,Feature23,0
+Particle Swarm Optimization,42,Feature26,1
+Particle Swarm Optimization,42,Feature27,1
+Particle Swarm Optimization,42,Feature36,0
+Particle Swarm Optimization,42,Feature38,0
+Particle Swarm Optimization,42,Feature40,0
+Particle Swarm Optimization,42,Feature41,0
+Particle Swarm Optimization,42,Feature49,0
+Particle Swarm Optimization,42,Feature78,1
+Particle Swarm Optimization,42,Feature81,1
+Particle Swarm Optimization,42,Feature83,1
+Particle Swarm Optimization,42,Feature96,1
+Particle Swarm Optimization,42,Feature106,1
+Particle Swarm Optimization,42,Feature108,0
+Particle Swarm Optimization,42,Feature116,1
+Particle Swarm Optimization,42,Feature121,1
+Particle Swarm Optimization,42,Feature123,0
+Particle Swarm Optimization,42,Feature124,1
+Particle Swarm Optimization,123,Feature7,0
+Particle Swarm Optimization,123,Feature11,1
+Particle Swarm Optimization,123,Feature13,1
+Particle Swarm Optimization,123,Feature14,1
+Particle Swarm Optimization,123,Feature15,1
+Particle Swarm Optimization,123,Feature23,1
+Particle Swarm Optimization,123,Feature26,1
+Particle Swarm Optimization,123,Feature27,0
+Particle Swarm Optimization,123,Feature36,0
+Particle Swarm Optimization,123,Feature38,0
+Particle Swarm Optimization,123,Feature40,0
+Particle Swarm Optimization,123,Feature41,0
+Particle Swarm Optimization,123,Feature49,1
+Particle Swarm Optimization,123,Feature78,1
+Particle Swarm Optimization,123,Feature81,0
+Particle Swarm Optimization,123,Feature83,0
+Particle Swarm Optimization,123,Feature96,1
+Particle Swarm Optimization,123,Feature106,1
+Particle Swarm Optimization,123,Feature108,1
+Particle Swarm Optimization,123,Feature116,1
+Particle Swarm Optimization,123,Feature121,0
+Particle Swarm Optimization,123,Feature123,0
+Particle Swarm Optimization,123,Feature124,1
+Particle Swarm Optimization,2026,Feature7,0
+Particle Swarm Optimization,2026,Feature11,1
+Particle Swarm Optimization,2026,Feature13,1
+Particle Swarm Optimization,2026,Feature14,1
+Particle Swarm Optimization,2026,Feature15,0
+Particle Swarm Optimization,2026,Feature23,1
+Particle Swarm Optimization,2026,Feature26,1
+Particle Swarm Optimization,2026,Feature27,1
+Particle Swarm Optimization,2026,Feature36,0
+Particle Swarm Optimization,2026,Feature38,0
+Particle Swarm Optimization,2026,Feature40,0
+Particle Swarm Optimization,2026,Feature41,1
+Particle Swarm Optimization,2026,Feature49,1
+Particle Swarm Optimization,2026,Feature78,1
+Particle Swarm Optimization,2026,Feature81,1
+Particle Swarm Optimization,2026,Feature83,0
+Particle Swarm Optimization,2026,Feature96,0
+Particle Swarm Optimization,2026,Feature106,0
+Particle Swarm Optimization,2026,Feature108,0
+Particle Swarm Optimization,2026,Feature116,1
+Particle Swarm Optimization,2026,Feature121,0
+Particle Swarm Optimization,2026,Feature123,0
+Particle Swarm Optimization,2026,Feature124,0
+Simulated Annealing,42,Feature7,0
+Simulated Annealing,42,Feature11,0
+Simulated Annealing,42,Feature13,1
+Simulated Annealing,42,Feature14,1
+Simulated Annealing,42,Feature15,0
+Simulated Annealing,42,Feature23,0
+Simulated Annealing,42,Feature26,0
+Simulated Annealing,42,Feature27,0
+Simulated Annealing,42,Feature36,1
+Simulated Annealing,42,Feature38,1
+Simulated Annealing,42,Feature40,0
+Simulated Annealing,42,Feature41,1
+Simulated Annealing,42,Feature49,1
+Simulated Annealing,42,Feature78,1
+Simulated Annealing,42,Feature81,0
+Simulated Annealing,42,Feature83,1
+Simulated Annealing,42,Feature96,1
+Simulated Annealing,42,Feature106,1
+Simulated Annealing,42,Feature108,0
+Simulated Annealing,42,Feature116,0
+Simulated Annealing,42,Feature121,0
+Simulated Annealing,42,Feature123,1
+Simulated Annealing,42,Feature124,0
+Simulated Annealing,123,Feature7,0
+Simulated Annealing,123,Feature11,0
+Simulated Annealing,123,Feature13,1
+Simulated Annealing,123,Feature14,1
+Simulated Annealing,123,Feature15,1
+Simulated Annealing,123,Feature23,1
+Simulated Annealing,123,Feature26,0
+Simulated Annealing,123,Feature27,0
+Simulated Annealing,123,Feature36,0
+Simulated Annealing,123,Feature38,0
+Simulated Annealing,123,Feature40,1
+Simulated Annealing,123,Feature41,0
+Simulated Annealing,123,Feature49,1
+Simulated Annealing,123,Feature78,1
+Simulated Annealing,123,Feature81,1
+Simulated Annealing,123,Feature83,0
+Simulated Annealing,123,Feature96,1
+Simulated Annealing,123,Feature106,1
+Simulated Annealing,123,Feature108,1
+Simulated Annealing,123,Feature116,1
+Simulated Annealing,123,Feature121,1
+Simulated Annealing,123,Feature123,0
+Simulated Annealing,123,Feature124,0
+Simulated Annealing,2026,Feature7,0
+Simulated Annealing,2026,Feature11,0
+Simulated Annealing,2026,Feature13,1
+Simulated Annealing,2026,Feature14,1
+Simulated Annealing,2026,Feature15,1
+Simulated Annealing,2026,Feature23,0
+Simulated Annealing,2026,Feature26,0
+Simulated Annealing,2026,Feature27,0
+Simulated Annealing,2026,Feature36,1
+Simulated Annealing,2026,Feature38,1
+Simulated Annealing,2026,Feature40,0
+Simulated Annealing,2026,Feature41,0
+Simulated Annealing,2026,Feature49,1
+Simulated Annealing,2026,Feature78,1
+Simulated Annealing,2026,Feature81,1
+Simulated Annealing,2026,Feature83,1
+Simulated Annealing,2026,Feature96,1
+Simulated Annealing,2026,Feature106,1
+Simulated Annealing,2026,Feature108,1
+Simulated Annealing,2026,Feature116,0
+Simulated Annealing,2026,Feature121,0
+Simulated Annealing,2026,Feature123,0
+Simulated Annealing,2026,Feature124,1
