@@ -1,0 +1,212 @@
+{
+    "task": 11,
+    "classifier": "RandomForestClassifier",
+    "hyperparameter_optimization": "Advanced PSO (Task 9/10)",
+    "objective_function_used_in_tuning": "1 - Validation Macro-F1",
+    "random_state": 42,
+    "target_column": "class",
+    "official_scenario_numbering": {
+        "1": "Concept Drift P(Y|X)",
+        "2": "Covariate Shift P(X)",
+        "3": "Emerging Class",
+        "4": "Label Distribution Shift P(Y)"
+    },
+    "part1_numbering_note": "Part 1 script numbering differs from the instructor's official scenario numbering. The mapping is explicitly recorded per scenario.",
+    "data_leakage_controls": {
+        "hyperparameters_selected_using": "Historical validation data only",
+        "final_fit_after_tuning": "Historical train + historical validation",
+        "historical_test_used_for_training_or_selection": false,
+        "later_data_used_for_training_or_selection": false,
+        "future_datasets_used_only_for_final_evaluation": true
+    },
+    "standard_model": {
+        "optimization_summary": "task9_10_advanced_standard_summary.json",
+        "best_hyperparameters": {
+            "n_estimators": 100,
+            "max_depth": null,
+            "min_samples_split": 2,
+            "min_samples_leaf": 1,
+            "max_features": 0.3,
+            "criterion": "entropy",
+            "max_samples": null,
+            "class_weight": null
+        },
+        "training_datasets": [
+            "train_selected.csv",
+            "validation_selected.csv"
+        ],
+        "final_fit_records": 5043,
+        "training_classes": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "selected_features": [
+            "Feature7",
+            "Feature11",
+            "Feature13",
+            "Feature14",
+            "Feature15",
+            "Feature23",
+            "Feature26",
+            "Feature27",
+            "Feature36",
+            "Feature38",
+            "Feature40",
+            "Feature41",
+            "Feature49",
+            "Feature78",
+            "Feature81",
+            "Feature83",
+            "Feature96",
+            "Feature106",
+            "Feature108",
+            "Feature116",
+            "Feature121",
+            "Feature123",
+            "Feature124"
+        ],
+        "model_file": "task11_advanced_standard_final_model.joblib"
+    },
+    "emerging_model": {
+        "optimization_summary": "task9_10_advanced_emerging_summary.json",
+        "best_hyperparameters": {
+            "n_estimators": 100,
+            "max_depth": null,
+            "min_samples_split": 2,
+            "min_samples_leaf": 1,
+            "max_features": "log2",
+            "criterion": "entropy",
+            "max_samples": null,
+            "class_weight": null
+        },
+        "training_datasets": [
+            "emerging_train_selected.csv",
+            "emerging_validation_selected.csv"
+        ],
+        "final_fit_records": 4632,
+        "training_classes": [
+            1,
+            2,
+            3,
+            5,
+            6
+        ],
+        "evaluation_classes_for_emerging_scenario": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "excluded_class": 4,
+        "selected_features": [
+            "Feature7",
+            "Feature11",
+            "Feature13",
+            "Feature14",
+            "Feature15",
+            "Feature17",
+            "Feature23",
+            "Feature26",
+            "Feature27",
+            "Feature34",
+            "Feature36",
+            "Feature38",
+            "Feature41",
+            "Feature78",
+            "Feature81",
+            "Feature83",
+            "Feature93",
+            "Feature96",
+            "Feature106",
+            "Feature107",
+            "Feature108",
+            "Feature116",
+            "Feature123"
+        ],
+        "model_file": "task11_advanced_emerging_final_model.joblib",
+        "unknown_class_detection_implemented": false
+    },
+    "scenario_evaluation_design": {
+        "official_scenarios": [
+            {
+                "scenario_number": 1,
+                "scenario": "Scenario 1 - Concept Drift P(Y|X)",
+                "model_track": "standard",
+                "dataset": "new_data_selected.csv",
+                "part1_analysis_script": "scenario_3_concept_drift.py",
+                "part1_evidence_file": "scenario_3_concept_drift_matches.csv",
+                "shared_later_window_id": "standard_new_data_window",
+                "independent_scenario_dataset": false,
+                "interpretation": "Evaluated on the common later-period window. Part 1 investigates conditional label changes among comparable records. The Task 11 score is not an isolated causal estimate of concept drift."
+            },
+            {
+                "scenario_number": 2,
+                "scenario": "Scenario 2 - Covariate Shift P(X)",
+                "model_track": "standard",
+                "dataset": "new_data_selected.csv",
+                "part1_analysis_script": "scenario_1_covariate_shift.py",
+                "part1_evidence_file": "scenario_1_covariate_shift_results.csv",
+                "shared_later_window_id": "standard_new_data_window",
+                "independent_scenario_dataset": false,
+                "interpretation": "Evaluated on the common later-period window. Part 1 compares historical and later feature distributions using feature-wise KS tests."
+            },
+            {
+                "scenario_number": 3,
+                "scenario": "Scenario 3 - Emerging Class",
+                "model_track": "emerging",
+                "dataset": "emerging_new_data_selected.csv",
+                "part1_analysis_script": "scenario_4_emerging_class.py",
+                "part1_evidence_file": "scenario_4_emerging_class_summary.csv",
+                "shared_later_window_id": "emerging_new_data_window",
+                "independent_scenario_dataset": true,
+                "interpretation": "Class 4 is excluded from historical training and validation of the emerging model, then introduced in the later evaluation. The closed-set classifier has no Class 4 output, so Class 4 recall is zero unless an unknown-class mechanism is added."
+            },
+            {
+                "scenario_number": 4,
+                "scenario": "Scenario 4 - Label Distribution Shift P(Y)",
+                "model_track": "standard",
+                "dataset": "new_data_selected.csv",
+                "part1_analysis_script": "scenario_2_label_shift.py",
+                "part1_evidence_file": "scenario_2_label_shift_results.csv",
+                "shared_later_window_id": "standard_new_data_window",
+                "independent_scenario_dataset": false,
+                "interpretation": "Evaluated on the common later-period window. Part 1 compares historical and later class proportions using a chi-square test."
+            }
+        ],
+        "shared_window_explanation": "Official Scenarios 1, 2 and 4 use the same later-period selected records from new_data_selected.csv. Their scores are repeated for transparent reporting, not treated as independent test estimates. Scenario 3 uses emerging_new_data_selected.csv.",
+        "part1_diagnostic_evidence": {
+            "Scenario 1 - Concept Drift P(Y|X)": {
+                "part1_analysis_script": "scenario_3_concept_drift.py",
+                "part1_evidence_file": "C:\\Users\\jhhuk\\OPTO\\results\\scenario_3_concept_drift_matches.csv",
+                "evidence_file_exists": true
+            },
+            "Scenario 2 - Covariate Shift P(X)": {
+                "part1_analysis_script": "scenario_1_covariate_shift.py",
+                "part1_evidence_file": "C:\\Users\\jhhuk\\OPTO\\results\\scenario_1_covariate_shift_results.csv",
+                "evidence_file_exists": true
+            },
+            "Scenario 3 - Emerging Class": {
+                "part1_analysis_script": "scenario_4_emerging_class.py",
+                "part1_evidence_file": "C:\\Users\\jhhuk\\OPTO\\results\\scenario_4_emerging_class_summary.csv",
+                "evidence_file_exists": true
+            },
+            "Scenario 4 - Label Distribution Shift P(Y)": {
+                "part1_analysis_script": "scenario_2_label_shift.py",
+                "part1_evidence_file": "C:\\Users\\jhhuk\\OPTO\\results\\scenario_2_label_shift_results.csv",
+                "evidence_file_exists": true
+            }
+        }
+    },
+    "output_files": [
+        "task11_advanced_scenario_metrics.csv",
+        "task11_advanced_per_class_metrics.csv",
+        "task11_advanced_standard_final_model.joblib",
+        "task11_advanced_emerging_final_model.joblib"
+    ]
+}
